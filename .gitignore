@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+*.log
+desktop.ini
+# Models are trained locally; only source configuration and reports belong in git.
+models/*.joblib
+reports/*.joblib

@@ -1,0 +1,9 @@
+{
+  "physical_ranges": {
+    "ph": [0,14], "do": [0,30], "temp_water": [-2,50], "air_temp": [-20,60],
+    "salinity": [0,50], "cod": [0,10000], "nh4": [0,10000], "nh3": [0,10000],
+    "tss": [0,10000], "bod5": [0,10000]
+  },
+  "saturation": {"nh4": 500, "cod": 560},
+  "nonnegative": ["cod","nh4","nh3","tss","do","salinity","transparency","phosphate","bod5","turbidity","alkalinity","h2s","coliform","cn","fluoride","as","cd","pb","cu","hg","zn","cr_total","cr6","mn","fe","oil"]
+}

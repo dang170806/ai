@@ -1,0 +1,247 @@
+{
+  "data_source": "project data directory; marine DSS seed database",
+  "rule_reconstruction": {
+    "oyster": {
+      "rows": 10000,
+      "score_max_abs_error": 3.2034641606060177e-10,
+      "score_mean_abs_error": 4.445938872610356e-12,
+      "label_accuracy": 1.0,
+      "target": "rule reproduction only; generated labels are not independent evidence"
+    },
+    "cobia": {
+      "rows": 10000,
+      "score_max_abs_error": 4.737321646075543e-13,
+      "score_mean_abs_error": 2.1350697598787606e-13,
+      "label_accuracy": 1.0,
+      "target": "rule reproduction only; generated labels are not independent evidence"
+    }
+  },
+  "hk_independent_check": {
+    "oyster": {
+      "rows": 25000,
+      "accuracy": 0.40468,
+      "macro_f1": 0.2907454991302962,
+      "danger_recall": 0.24650203107872848,
+      "confusion_matrix": {
+        "very_suitable": {
+          "very_suitable": 37,
+          "suitable": 2324,
+          "very_unsuitable": 67
+        },
+        "suitable": {
+          "very_suitable": 170,
+          "suitable": 6257,
+          "very_unsuitable": 636
+        },
+        "very_unsuitable": {
+          "very_suitable": 558,
+          "suitable": 11128,
+          "very_unsuitable": 3823
+        }
+      },
+      "coverage_mean": 0.6277056277056277,
+      "note": "Independent HK label comparison; HK Final_Score has a different derivation and sediment fields are excluded."
+    },
+    "cobia": {
+      "rows": 25000,
+      "accuracy": 0.33616,
+      "macro_f1": 0.3045088182923808,
+      "danger_recall": 0.23231671932426334,
+      "confusion_matrix": {
+        "very_suitable": {
+          "very_suitable": 756,
+          "suitable": 1631,
+          "very_unsuitable": 41
+        },
+        "suitable": {
+          "very_suitable": 2226,
+          "suitable": 4045,
+          "very_unsuitable": 792
+        },
+        "very_unsuitable": {
+          "very_suitable": 3736,
+          "suitable": 8170,
+          "very_unsuitable": 3603
+        }
+      },
+      "coverage_mean": 0.4894736842105264,
+      "note": "Independent HK label comparison; HK Final_Score has a different derivation and sediment fields are excluded."
+    }
+  },
+  "forecast_baseline": {
+    "status": "baseline only",
+    "horizon_label": "mẫu kế tiếp",
+    "hourly_daily_model": "not trained: vandon_daily.csv and IoT history are not present",
+    "per_variable": {
+      "do": {
+        "persistence_mae_next_sample": 1.0522281432821108,
+        "validation_rows": 19337
+      },
+      "temp_water": {
+        "persistence_mae_next_sample": 2.320707131365775,
+        "validation_rows": 19337
+      },
+      "ph": {
+        "persistence_mae_next_sample": 0.2272752125467522,
+        "validation_rows": 19337
+      },
+      "salinity": {
+        "persistence_mae_next_sample": 1.7208081224686744,
+        "validation_rows": 19337
+      },
+      "tss": {
+        "persistence_mae_next_sample": 4.111825710044265,
+        "validation_rows": 19337
+      }
+    },
+    "median_observation_gap_days": 30.0
+  },
+  "completion_note": "No validated per-target GroupKFold model is shipped; unvalidated criteria remain missing or use station_prior.",
+  "completion_by_parameter": {
+    "air_temp": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "alkalinity": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "as": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "bod5": {
+      "source": "station_prior available",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "cd": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "cn": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "cod": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "coliform": {
+      "source": "station_prior available",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "cr6": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "cr_total": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "cu": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "do": {
+      "source": "station_prior available",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "fe": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "fluoride": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "h2s": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "hg": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "mn": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "nh3": {
+      "source": "station_prior available",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "nh4": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "oil": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "pb": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "ph": {
+      "source": "station_prior available",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "phosphate": {
+      "source": "station_prior available",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "salinity": {
+      "source": "station_prior available",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "temp_water": {
+      "source": "station_prior available",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "transparency": {
+      "source": "station_prior available",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "tss": {
+      "source": "station_prior available",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    },
+    "zn": {
+      "source": "missing unless supplied by sensor/lab",
+      "validated_regression": false,
+      "reporting": "per-target holdout metric unavailable: no trained validated target model"
+    }
+  },
+  "known_absent_data": [
+    "data/vandon_daily.csv",
+    "Vân Đồn quarterly lab series",
+    "minute IoT history"
+  ]
+}

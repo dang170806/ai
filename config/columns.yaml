@@ -1,0 +1,33 @@
+{
+  "columns": {
+    "cod": ["cod", "chemical oxygen demand", "hoa hoc oxygen demand"],
+    "nh4": ["nh4", "nh4+", "ammonium", "amoni", "amoni nh4", "amon i nh4"],
+    "nh3": ["nh3", "unionised ammonia", "unionized ammonia", "nh3 amoniac tu do"],
+    "ph": ["ph"],
+    "temp_water": ["temperature", "temperature c", "water temperature", "temp", "nhiet do nuoc bien", "nhiet do nuoc"],
+    "tss": ["tss", "suspended solids", "tong chat ran lo lung", "tong chat ran lo lung tss"],
+    "do": ["do", "dissolved oxygen", "oxy hoa tan"],
+    "salinity": ["salinity", "sal", "do man"],
+    "transparency": ["transparency", "secchi disc depth m", "secchi depth m", "do trong"],
+    "phosphate": ["po4", "po43", "orthophosphate phosphorus", "phosphate", "phosphat", "phosphat po43 tinh theo p"],
+    "bod5": ["bod5", "bod", "biochemical oxygen demand"],
+    "turbidity": ["turbidity", "do duc"],
+    "air_temp": ["air temperature", "nhiet do khong khi"],
+    "alkalinity": ["alkalinity", "do kiem"],
+    "h2s": ["h2s"],
+    "coliform": ["coliform", "faecal coliforms", "fecal coliforms"],
+    "cn": ["cn", "cn-", "cyanide", "xianua", "xianua cn"],
+    "fluoride": ["fluoride", "fluoride f", "florua", "florua f"],
+    "as": ["arsenic", "as", "asen", "asen as"],
+    "cd": ["cadmium", "cd", "cadimi", "cadimi cd"],
+    "pb": ["lead", "pb", "chi", "chi pb"],
+    "cu": ["copper", "cu", "dong", "dong cu"],
+    "hg": ["mercury", "hg", "thuy ngan"],
+    "zn": ["zinc", "zn", "kem", "kem zn"],
+    "cr_total": ["total chromium", "total cr", "tong crom", "cr total", "cr"],
+    "cr6": ["chromium vi", "cr6", "cr6+", "crom vi cr6"],
+    "mn": ["manganese", "mn", "mangan", "mangan mn"],
+    "fe": ["iron", "fe", "sat", "sat fe"],
+    "oil": ["mineral oil", "oil", "tong dau mo khoang"]
+  }
+}
