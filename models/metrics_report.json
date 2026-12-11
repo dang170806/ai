@@ -1,0 +1,274 @@
+{
+  "created_at_utc": "2026-12-10T17:49:25.212669+00:00",
+  "data_dir": "D:\\IntroAI",
+  "training_size": "50k",
+  "stage1": {
+    "model_name": "IterativeImputer+LightGBM",
+    "model": {
+      "mae": 636.9964163322525,
+      "rmse": 7656.254223090923,
+      "r2": 0.2380166749701792
+    },
+    "baseline_mean": {
+      "mae": 751.152672279667,
+      "rmse": 7655.544759798936,
+      "r2": 0.2381578860990874
+    },
+    "baseline_knn": {
+      "mae": 796.4884867604924,
+      "rmse": 7476.77642941309,
+      "r2": 0.2733227475907418
+    },
+    "columns": [
+      "temperature",
+      "salinity",
+      "ph",
+      "do",
+      "turbidity",
+      "tss",
+      "ammonia",
+      "phosphate",
+      "nitrate",
+      "bod",
+      "cod",
+      "chlorophyll_a",
+      "cyanide",
+      "coliform"
+    ],
+    "mae_by_column": {
+      "temperature": 2.7002469160676497,
+      "salinity": 1.8714391870952132,
+      "ph": 0.20578178636020672,
+      "do": 1.015948936628548,
+      "turbidity": 0.8154541179829613,
+      "tss": 4.530579164129376,
+      "ammonia": 0.04424400089555505,
+      "phosphate": 0.016287747781952876,
+      "nitrate": 1.7495936748568224,
+      "bod": 0.44712855545482055,
+      "cod": 4034.8903695393624,
+      "chlorophyll_a": 3.943694532563021,
+      "cyanide": 0.06466455452382383,
+      "coliform": 3875.1914420174808
+    },
+    "residual_std_by_column": {
+      "temperature": 3.547452456536521,
+      "salinity": 3.672766295247563,
+      "ph": 0.27061377838995254,
+      "do": 1.493161102815144,
+      "turbidity": 1.475411625476353,
+      "tss": 6.980793856654952,
+      "ammonia": 0.8814736723987238,
+      "phosphate": 0.06759674909980545,
+      "nitrate": 3.717444267107373,
+      "bod": 0.7967135287262628,
+      "cod": 5734.528592072027,
+      "chlorophyll_a": 8.425725746535576,
+      "cyanide": 0.08350677229575786,
+      "coliform": 26307.683607400384
+    },
+    "validation_rows": 5247,
+    "masked_fraction": 0.2
+  },
+  "forecast": {
+    "status": "trained",
+    "model": "Ridge multi-horizon",
+    "features": [
+      "temperature",
+      "salinity",
+      "ph",
+      "do",
+      "turbidity",
+      "tss",
+      "ammonia",
+      "phosphate",
+      "nitrate",
+      "bod",
+      "cod",
+      "chlorophyll_a",
+      "cyanide",
+      "coliform"
+    ],
+    "training_windows": 40000,
+    "horizons_hours": [
+      6,
+      12,
+      24
+    ],
+    "validation_rows": 8000,
+    "ridge_rmse": 9047.323056410876,
+    "persistence_rmse": 9699.50476400325
+  },
+  "risk_cagio": {
+    "model": "RandomForestClassifier",
+    "train_rows": 40000,
+    "test_rows": 10000,
+    "features": [
+      "Độ mặn",
+      "pH",
+      "Nhiệt độ nước biển",
+      "DO",
+      "Tổng chất rắn lơ lửng (TSS)",
+      "Amoni (NH4+)",
+      "Phosphat (PO43- tính theo P)",
+      "Florua (F-)",
+      "Xianua (CN-)",
+      "Asen (As)",
+      "Cadimi (Cd)",
+      "Chì (Pb)",
+      "Crom VI (Cr6+)",
+      "Tổng Crom",
+      "Đồng (Cu)",
+      "Kẽm (Zn)",
+      "Mangan (Mn)",
+      "Sắt (Fe)",
+      "Tổng dầu mỡ khoáng"
+    ],
+    "label_column": "label3",
+    "classes": [
+      "Phù hợp",
+      "Rất không phù hợp",
+      "Rất phù hợp"
+    ],
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "danger_recall": 1.0,
+    "confusion_matrix": [
+      [
+        3400,
+        0,
+        0
+      ],
+      [
+        0,
+        3400,
+        0
+      ],
+      [
+        0,
+        0,
+        3200
+      ]
+    ],
+    "classification_report": {
+      "Phù hợp": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3400.0
+      },
+      "Rất không phù hợp": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3400.0
+      },
+      "Rất phù hợp": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3200.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10000.0
+      }
+    }
+  },
+  "risk_hau": {
+    "model": "RandomForestClassifier",
+    "train_rows": 40000,
+    "test_rows": 10000,
+    "features": [
+      "Nhiệt độ nước biển",
+      "pH",
+      "DO",
+      "Độ mặn",
+      "Độ trong",
+      "TSS",
+      "CN-",
+      "Coliform",
+      "As",
+      "Hg",
+      "Pb",
+      "Cd",
+      "Cu",
+      "Zn",
+      "Cr",
+      "Độ kiềm",
+      "H2S",
+      "Nhiệt độ không khí",
+      "BOD5",
+      "COD",
+      "NH3"
+    ],
+    "label_column": "label3",
+    "classes": [
+      "Phù hợp",
+      "Rất không phù hợp",
+      "Rất phù hợp"
+    ],
+    "accuracy": 0.9981,
+    "macro_f1": 0.9980851774237239,
+    "danger_recall": 0.9997058823529412,
+    "confusion_matrix": [
+      [
+        3388,
+        1,
+        11
+      ],
+      [
+        1,
+        3399,
+        0
+      ],
+      [
+        6,
+        0,
+        3194
+      ]
+    ],
+    "classification_report": {
+      "Phù hợp": {
+        "precision": 0.9979381443298969,
+        "recall": 0.9964705882352941,
+        "f1-score": 0.9972038263428992,
+        "support": 3400.0
+      },
+      "Rất không phù hợp": {
+        "precision": 0.9997058823529412,
+        "recall": 0.9997058823529412,
+        "f1-score": 0.9997058823529412,
+        "support": 3400.0
+      },
+      "Rất phù hợp": {
+        "precision": 0.9965678627145086,
+        "recall": 0.998125,
+        "f1-score": 0.9973458235753317,
+        "support": 3200.0
+      },
+      "accuracy": 0.9981,
+      "macro avg": {
+        "precision": 0.9980706297991156,
+        "recall": 0.9981004901960784,
+        "f1-score": 0.9980851774237239,
+        "support": 10000.0
+      },
+      "weighted avg": {
+        "precision": 0.9981006851408077,
+        "recall": 0.9981,
+        "f1-score": 0.9980999645006919,
+        "support": 10000.0
+      }
+    }
+  }
+}
